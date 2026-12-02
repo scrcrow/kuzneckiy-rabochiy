@@ -1,0 +1,1607 @@
+<!DOCTYPE html>
+<html lang="ru" style="scroll-behavior:smooth;">
+<head>
+  <meta charset="UTF-8">
+  <title>Кузнецкий рабочий — магазин спецодежды в Новокузнецке</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Sans+Narrow:wght@700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --graphite:   #2b2b2b;
+      --accent:     #b35c2e;
+      --cream:      #f5e6c8;
+      --bg:         #f5f5f5;
+      --card:       #ffffff;
+      --border:     #e0e0e0;
+      --text:       #1a1a1a;
+      --text-muted: #666666;
+      --eco-bg:     #d9ead3;
+      --eco-text:   #2d5016;
+      --std-bg:     #fdf2cc;
+      --std-text:   #7a5c00;
+      --prem-bg:    #d6e4f0;
+      --prem-text:  #1a3a5c;
+    }
+    body { margin: 0; font-family: 'PT Sans', Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    h1, h2, h3 { font-family: 'PT Sans Narrow', 'PT Sans', Arial, sans-serif; font-weight: 700; }
+    a { color: var(--accent); }
+        /* Отступ при прокрутке к якорям, чтобы заголовок не прятался под навигацией */
+    #kostyumy, #kurtki, #bryuki, #obuv-tovary, #taktika,
+    #siz-tovary, #med-tovary, #mvd-tovary, #services-tovary, #active-tovary, #contacts {
+      scroll-margin-top: 70px;
+    }
+  </style>
+</head>
+<body>
+
+  <div style="background:#1f1f1f; color:var(--cream); font-size:14px; padding:8px 20px;">
+    <div style="max-width:1100px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+      <div>
+        <a href="tel:+79133131028" style="color:var(--cream); text-decoration:none;">📞 +7 913 313-10-28</a>
+        <span style="margin-left:18px; opacity:0.75;">🕐 Пн–Пт 10:00–18:00</span>
+      </div>
+      <div>
+        <a href="https://wa.me/79133131028" target="_blank" style="color:var(--cream); text-decoration:none; opacity:0.9;">💬 WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <header style="background:var(--graphite); color:var(--cream); padding:28px 20px; text-align:center; border-bottom:4px solid var(--accent);">
+    <h1 style="margin:0; font-size:34px; letter-spacing:1px;">Кузнецкий рабочий</h1>
+    <p style="margin:8px 0 0; font-size:16px; color:var(--cream); opacity:0.9;">
+      Спецодежда, обувь и СИЗ в Новокузнецке — для предприятий и частных клиентов
+    </p>
+    <p style="margin:6px 0 0; font-size:14px; color:var(--cream); opacity:0.7;">
+      Работаем напрямую с производителями. Нет нужного размера — подберём или закажем.
+    </p>
+  </header>
+
+  <nav style="background:var(--card); border-bottom:1px solid var(--border); padding:0 20px; position:sticky; top:0; z-index:10;">
+    <div style="max-width:1100px; margin:0 auto; display:flex; justify-content:center; flex-wrap:wrap; gap:0;">
+      <a href="#kostyumy" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Рабочая одежда</a>
+      <a href="#obuv-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Обувь</a>
+      <a href="#siz-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">СИЗ</a>
+      <a href="#med-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Медицина</a>
+      <a href="#mvd-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">МВД</a>
+      <a href="#services-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Сферы услуг</a>
+      <a href="#active-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Активный отдых</a>
+      <a href="#contacts" style="padding:16px 14px; text-decoration:none; color:var(--accent); font-size:15px; border-bottom:3px solid transparent; font-weight:bold;">Контакты</a>
+    </div>
+  </nav>
+
+  <main style="padding:40px 20px; max-width:1400px; margin:0 auto;">
+
+    <h2 style="text-align:center; font-size:28px; margin-top:0;">Наш ассортимент</h2>
+     <p style="text-align:center; color:var(--text-muted); font-style:italic; font-size:14px; margin-top:6px;">
+      Показаны самые популярные модели. Полный выбор — в магазине или по телефону.
+    </p>
+
+       <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:16px; margin-top:36px; width:100%;"> 
+
+      <div id="workwear" style="background:var(--card); border:1px solid var(--border); padding:18px; border-radius:8px;">
+        <h3 style="margin:0 0 10px;"><a href="#kostyumy" style="color:var(--text); text-decoration:none;">Рабочая одежда</a></h3>
+        <ul style="margin:0; padding-left:18px; line-height:1.65;">
+          <li><a href="#kostyumy" style="color:var(--text); text-decoration:none;">Костюмы рабочие</a></li>
+          <li><a href="#kurtki" style="color:var(--text); text-decoration:none;">Куртки</a></li>
+          <li><a href="#bryuki" style="color:var(--text); text-decoration:none;">Брюки и полукомбинезоны</a></li>
+        </ul>
+      </div>
+
+      <div id="obuv" style="background:var(--card); border:1px solid var(--border); padding:18px; border-radius:8px;">
+        <h3 style="margin:0 0 10px;"><a href="#obuv-tovary" style="color:var(--text); text-decoration:none;">Обувь</a></h3>
+        <ul style="margin:0; padding-left:18px; line-height:1.65;">
+          <li><a href="#obuv-tovary" style="color:var(--text); text-decoration:none;">Спецобувь</a></li>
+          <li><a href="#taktika" style="color:var(--text); text-decoration:none;">Тактическая обувь</a></li>
+        </ul>
+      </div>
+
+      <a href="#siz-tovary" style="background:var(--card); border:1px solid var(--border); padding:18px; border-radius:8px; text-decoration:none; display:block;">
+        <h3 style="margin:0 0 10px; color:var(--text);">СИЗ</h3>
+        <ul style="margin:0; padding-left:18px; line-height:1.65; color:var(--text-muted); font-size:14px;">
+          <li>Каски, очки, перчатки, респираторы</li>
+        </ul>
+      </a>
+
+      <div id="med" style="background:var(--card); border:1px solid var(--border); padding:18px; border-radius:8px;">
+        <h3 style="margin:0 0 10px;"><a href="#med-tovary" style="color:var(--text); text-decoration:none;">Медицинская одежда</a></h3>
+        <ul style="margin:0; padding-left:18px; line-height:1.65;">
+          <li><a href="#med-halaty" style="color:var(--text); text-decoration:none;">Халаты</a></li>
+          <li><a href="#med-kostyumy" style="color:var(--text); text-decoration:none;">Костюмы</a></li>
+        </ul>
+      </div>
+
+      <a href="#mvd-tovary" style="background:var(--card); border:1px solid var(--border); padding:18px; border-radius:8px; text-decoration:none; display:block;">
+        <h3 style="margin:0 0 10px; color:var(--text);">Форма МВД</h3>
+        <ul style="margin:0; padding-left:18px; line-height:1.65; color:var(--text-muted); font-size:14px;">
+          <li>Рубашки, куртки, брюки и другое</li>
+        </ul>
+      </a>
+
+      <a href="#services-tovary" style="background:var(--card); border:1px solid var(--border); padding:18px; border-radius:8px; text-decoration:none; display:block;">
+        <h3 style="margin:0 0 10px; color:var(--text);">Одежда по сферам услуг</h3>
+        <ul style="margin:0; padding-left:18px; line-height:1.65; color:var(--text-muted); font-size:14px;">
+          <li>Охрана, общепит, клининг</li>
+        </ul>
+      </a>
+
+      <a href="#active-tovary" style="background:var(--card); border:1px solid var(--border); padding:18px; border-radius:8px; text-decoration:none; display:block;">
+        <h3 style="margin:0 0 10px; color:var(--text);">Одежда для активного отдыха</h3>
+        <ul style="margin:0; padding-left:18px; line-height:1.65; color:var(--text-muted); font-size:14px;">
+          <li>Камуфляж, тактика, туризм</li>
+        </ul>
+      </a>
+
+      <a href="#contacts" style="background:var(--card); border:2px solid var(--accent); padding:17px; border-radius:8px; text-decoration:none; display:block;">
+        <h3 style="margin-top:0; color:var(--accent); margin-bottom:6px;">О нас и контакты</h3>
+        <p style="margin:0; color:var(--text-muted); font-size:14px;">Адрес, телефон, часы работы →</p>
+      </a>
+
+    </div>
+
+           <!-- ===== О НАС ===== -->
+    <div style="margin-top:100px; padding:40px; background:var(--card); border:1px solid var(--border); border-radius:8px;">
+      <h2 style="text-align:center; margin-top:0; margin-bottom:30px; font-size:28px;">О нас</h2>
+
+      <div style="max-width:1000px; margin:0 auto; font-size:18px; line-height:1.8; text-align:justify;">
+        <p style="margin-bottom:20px;"><p>
+  <strong>«Кузнецкий рабочий»</strong> — магазин спецодежды в Новокузнецке. С 2020 года мы работаем напрямую с производителями, что 
+  позволяет нам держать честные цены без лишних наценок и предлагать широкий ассортимент.
+</p>
+<p>
+  Одеваем предприятия и частных клиентов: от рабочей одежды и прочной спецобуви до форменных костюмов для медицины, сферы услуг и <strong>форменной одежды МВД</strong>. 
+  В ассортименте также представлена <strong>тактическая обувь</strong> для охоты, туризма и активного отдыха.
+</p>
+<p style="margin-bottom:0;">
+  <strong>Работаем с организациями:</strong> безнал, договоры, полный пакет документов. Если нужного размера нет в наличии — подберём подходящую замену или оформим заказ у завода. 
+  В магазине вы всегда можете оценить качество материалов и примерить одежду перед покупкой.
+</p>
+      </div>
+    </div>
+
+    <!-- ===== КОСТЮМЫ РАБОЧИЕ ===== -->
+    <div id="kostyumy" style="margin-top:50px;">
+      <h2 style="text-align:center; margin-top:0;">Костюмы рабочие</h2>
+            <div id="setka-kostyumy" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px; margin-top:30px;"></div>
+   </div>
+
+    <!-- ===== КУРТКИ ===== -->
+    <div id="kurtki" style="margin-top:50px;">
+      <h2 style="text-align:center; margin-top:0;">Куртки</h2>
+      <div id="setka-kurtki" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px; margin-top:30px;">
+      </div>
+    </div>
+
+    <!-- ===== БРЮКИ И ПОЛУКОМБИНЕЗОНЫ ===== -->
+    <div id="bryuki" style="margin-top:50px;">
+      <h2 style="text-align:center; margin-top:0;">Брюки и полукомбинезоны</h2>
+      <div id="setka-bryuki" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px; margin-top:30px;">
+      </div>
+    </div>
+
+        <!-- ===== ОБУВЬ ===== -->
+    <div id="obuv-tovary" style="margin-top:50px;">
+      <h2 style="text-align:center; margin-top:0;">Спецобувь</h2>
+      <div id="setka-obuv" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px; margin-top:30px;"></div>
+    </div>
+
+    <!-- ===== ТАКТИЧЕСКАЯ ОБУВЬ ===== -->
+    <div id="taktika" style="margin-top:50px;">
+      <h2 style="text-align:center; margin-top:0;">Тактическая обувь</h2>
+      <div id="setka-taktika" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px; margin-top:30px;">
+      </div>
+    </div>
+
+        <!-- ===== СИЗ ===== -->
+    <div id="siz-tovary" style="margin-top:50px;">
+      <h2 style="text-align:center; margin-top:0;">СИЗ</h2>
+      <div id="setka-siz" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px; margin-top:30px;">
+      </div>
+    </div>
+
+    <!-- ===== МЕДИЦИНСКАЯ ОДЕЖДА ===== -->
+    <div id="med-tovary" style="margin-top:50px;">
+      <h2 style="text-align:center; margin-top:0;">Медицинская одежда</h2>
+                          <!-- Халаты -->
+      <h3 id="med-halaty" style="text-align:center; margin-top:36px; scroll-margin-top:70px;">Халаты</h3>
+      <div id="setka-med-halaty" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px; margin-top:20px;"></div>
+                         <!-- Костюмы -->
+      <h3 id="med-kostyumy" style="text-align:center; margin-top:50px; scroll-margin-top:70px;">Костюмы</h3>
+      <div id="setka-med-kostyumy" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px; margin-top:20px;"></div>
+    </div>
+
+        <!-- ===== ФОРМА МВД ===== -->
+    <div id="mvd-tovary" style="margin-top:50px;">
+      <h2 style="text-align:center; margin-top:0;">Форма МВД</h2>
+      <div id="setka-mvd" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px; margin-top:30px;"></div>
+    </div>
+
+        <!-- ===== ОДЕЖДА ПО СФЕРАМ УСЛУГ ===== -->
+    <div id="services-tovary" style="margin-top:50px;">
+      <h2 style="text-align:center; margin-top:0;">Одежда по сферам услуг</h2>
+      <div id="setka-services" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px; margin-top:30px;"></div>
+    </div>
+
+        <!-- ===== ОДЕЖДА ДЛЯ АКТИВНОГО ОТДЫХА ===== -->
+    <div id="active-tovary" style="margin-top:50px;">
+      <h2 style="text-align:center; margin-top:0;">Одежда для активного отдыха</h2>
+      <div id="setka-active" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px; margin-top:30px;"></div>
+    </div>
+
+    <!-- ===== КОНТАКТЫ ===== -->
+    <div id="contacts" style="margin-top:70px; padding:30px; border-top:3px solid var(--accent); background:var(--card); border-radius:8px;">
+
+      <h2 style="text-align:center; margin-top:0;">Контакты</h2>
+
+      <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:30px; margin-top:24px;">
+
+        <div>
+          <h3 style="margin-top:0; color:var(--accent);">Наш адрес</h3>
+          <p style="margin:0 0 18px; font-size:17px;">г. Новокузнецк, ул. Вокзальная, 10</p>
+
+          <h3 style="color:var(--accent);">Телефон</h3>
+          <p style="margin:0 0 18px; font-size:17px;">
+            <a href="tel:+79133131028" style="color:var(--text); text-decoration:none; font-weight:bold;">+7 913 313-10-28</a>
+          </p>
+
+          <h3 style="color:var(--accent);">Мессенджеры</h3>
+          <p style="margin:0 0 18px; font-size:17px;">
+            <a href="https://wa.me/79133131028" target="_blank" style="color:var(--accent); text-decoration:none;">Написать в WhatsApp</a><br>
+            <span style="color:var(--text-muted); font-size:15px;">MAX: +7 913 313-10-28</span>
+          </p>
+
+          <h3 style="color:var(--accent);">Часы работы</h3>
+          <p style="margin:0 0 18px; font-size:17px;">Пн–Пт: 10:00 – 18:00</p>
+
+          <h3 style="color:var(--accent);">Мы во ВКонтакте</h3>
+          <p style="margin:0; font-size:17px;">
+            <a href="https://vk.ru/kzrab" target="_blank" style="color:var(--accent); text-decoration:none;">vk.ru/kzrab</a>
+          </p>
+        </div>
+
+        <div>
+          <iframe
+            src="https://yandex.ru/map-widget/v1/?ll=87.112930%2C53.744315&z=17&pt=87.112930,53.744315,pm2rdm"
+            width="100%"
+            height="400"
+            frameborder="0"
+            style="border-radius:6px; display:block;"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+    <!-- КНОПКА "НАВЕРХ" -->
+  <a href="#" id="knopka-naverh" style="position:fixed; right:24px; bottom:24px; width:44px; height:44px; line-height:44px; text-align:center; background:var(--graphite); color:var(--cream); border-radius:50%; text-decoration:none; font-size:22px; box-shadow:0 2px 8px rgba(0,0,0,0.2); display:none; z-index:100; opacity:0.85;">↑</a>
+  
+    <script>
+    // ==========================================
+    // 1. БАЗА ДАННЫХ ТОВАРОВ
+    // ==========================================
+    var tovary = [
+      {
+        gruppa: "kostyumy",
+        nazvanie: "Костюм Лигор",
+        segment: "ЭКОНОМ",
+        cena_min: "от 2 280 ₽",
+        varianty: [
+          {nazvanie: "куртка + брюки", cena: "2 480 ₽"},
+          {nazvanie: "куртка + полукомбинезон", cena: "2 630 ₽"}
+        ],
+        sostav: "Ткань \"Грета\" 65% полиэфир / 35% хлопок (+/-5%), плотность 210 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Серый", kod: "#888", foto: "ligor-ser.jpg"},
+          {nazvanie: "Чёрный", kod: "#222", foto: "ligor-black.jpg"},
+          {nazvanie: "Синий", kod: "#2a4a7a", foto: "ligor-sin-pk.jpg"},
+          {nazvanie: "Зелёный", kod: "#5a6b3a", foto: "ligor-zel.jpg"}
+        ]
+      },
+      {
+        gruppa: "kostyumy",
+        nazvanie: "Костюм Стандарт",
+        segment: "ЭКОНОМ",
+        cena_min: "2 242 ₽",
+        sostav: "Ткань \"Грета\" 65% полиэфир / 35% хлопок (+/-5%), плотность 210 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Синий", kod: "#2a4a7a", foto: "standart-sin.jpg"}
+        ]
+      },
+      {
+        gruppa: "kostyumy",
+        nazvanie: "Костюм женский Веснис-2",
+        segment: "ЭКОНОМ",
+        cena_min: "3 150 ₽",
+        sostav: "Ткань \"Грета\" 65% полиэфир / 35% хлопок (+/-5%), плотность 210 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Васильковый с серым", kod: "#6a8cbf", foto: "vesnis-vas-ser.jpg"},
+          {nazvanie: "Тёмно-синий с васильковым", kod: "#1e2f5c", foto: "vesnis-sin-vas.jpg"},
+          {nazvanie: "Тёмно-серый с красным", kod: "#5a5a5a", foto: "vesnis-grey-red.jpg"}
+        ]
+      },
+      {
+        gruppa: "kostyumy",
+        nazvanie: "Костюм Строй",
+        segment: "СТАНДАРТ",
+        cena_min: "от 5 600 ₽",
+                varianty: [
+          {nazvanie: "куртка + брюки", cena: "5 600 ₽"},
+          {nazvanie: "куртка + полукомбинезон", cena: "5 750 ₽"}
+        ],
+        sostav: "Ткань \"Смесовая\" 60% хлопок / 40% полиэфир, плотность 280 гр/м2, МВО-пропитка",
+        cveta: [
+          {nazvanie: "Серый", kod: "#888", foto: "stroy-grey.jpg"},
+          {nazvanie: "Синий", kod: "#2a4a7a", foto: "stroy-sin.jpg"}
+        ]
+      },
+      {
+        gruppa: "kostyumy",
+        nazvanie: "Костюм Бриготек",
+        segment: "СТАНДАРТ",
+        cena_min: "от 4 890 ₽",
+                varianty: [
+          {nazvanie: "куртка + брюки", cena: "4 890 ₽"},
+          {nazvanie: "куртка + полукомбинезон", cena: "5 100 ₽"}
+        ],
+        sostav: "Ткань \"Барьер\" 60% хлопок / 40% полиэфир, плотность 260 гр/м2 (+/-7гр) , ВО-пропитка",
+        cveta: [
+          {nazvanie: "Серый с оранжевым", kod: "#8a6a3a", foto: "brig-grey-orange.jpg"},
+          {nazvanie: "Зелёный с жёлтым", kod: "#5a6b3a", foto: "brig-green.jpg"},
+          {nazvanie: "Серый с красным", kod: "#8a4a4a", foto: "brig-grey-red.jpg"},
+          {nazvanie: "Серый", kod: "#888", foto: "brig-grey.jpg"},
+          {nazvanie: "Синий с васильковым", kod: "#2a4a7a", foto: "brig-sin.jpg"}
+        ]
+      },
+      {
+        gruppa: "kostyumy",
+        nazvanie: "Костюм Флофт",
+        segment: "СТАНДАРТ",
+        cena_min: "от 5 427 ₽",
+                varianty: [
+          {nazvanie: "куртка + брюки", cena: "5 427 ₽"},
+          {nazvanie: "куртка + полукомбинезон", cena: "5 655 ₽"}
+        ],
+        sostav: "Ткань \"Саржа\" 100% хлопок, плотность 250 гр/м2",
+        cveta: [
+          {nazvanie: "Тёмно-серый", kod: "#4a4a4a", foto: "floft-dark-grey.jpg"},
+          {nazvanie: "Светло-серый", kod: "#b8b8b8", foto: "floft-grey.jpg"}
+        ]
+      },
+      {
+        gruppa: "kostyumy",
+        nazvanie: "Костюм Липецк",
+        segment: "СТАНДАРТ",
+        cena_min: "от 4 151 ₽",
+                varianty: [
+          {nazvanie: "куртка + брюки", cena: "4 151 ₽"},
+          {nazvanie: "куртка + полукомбинезон", cena: "4 380 ₽"}
+        ],
+        sostav: "Ткань \"Смесовая\" 65% хлопок / 35% полиэфир, плотность 280 гр/м2, МВО-пропитка",
+        cveta: [
+          {nazvanie: "Синий с васильковым", kod: "#2a4a7a", foto: "lipeck-sin.jpg"},
+          {nazvanie: "Серый с оранжевым", kod: "#8a6a3a", foto: "lipeck-grey-orange.jpg"},
+          {nazvanie: "Серый", kod: "#888", foto: "lipeck-grey.jpg"}
+        ]
+      },
+      {
+        gruppa: "kostyumy",
+        nazvanie: "Костюм Лигор Премиум",
+        segment: "СТАНДАРТ",
+        cena_min: "от 3 496 ₽",
+                varianty: [
+          {nazvanie: "куртка + брюки", cena: "3 496 ₽"},
+          {nazvanie: "куртка + полукомбинезон", cena: "3 663 ₽"}
+        ],
+        sostav: "Ткань \"Смесовая\" 65% полиэфир / 35% хлопок, плотность 240 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Серый с красным", kod: "#8a4a4a", foto: "lig-prem-grey.jpg"},
+          {nazvanie: "Синий с васильковым", kod: "#2a4a7a", foto: "lig-prem-sin.jpg"}
+        ]
+      },
+      {
+        gruppa: "kostyumy",
+        nazvanie: "Костюм Нейч",
+        segment: "СТАНДАРТ",
+        cena_min: "4 040 ₽",
+        sostav: "Ткань \"Грета\" 65% полиэфир / 35% хлопок (+/-5%), плотность 210 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Серый", kod: "#888", foto: "neitch-grey.jpg"},
+          {nazvanie: "Синий с васильковым", kod: "#2a4a7a", foto: "neitch-sin.jpg"},
+          {nazvanie: "Чёрный с красным", kod: "#222", foto: "neitch-black.jpg"}
+        ]
+      },
+      {
+        gruppa: "kostyumy",
+        nazvanie: "Костюм Сервис",
+        segment: "ПРЕМИУМ",
+        cena_min: "6 200 ₽",
+        sostav: "Ткань \"Смесовая\" 65% полиэфир / 35% хлопок, плотность 240 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Серый", kod: "#888", foto: "servis.jpg"}
+        ]
+      },
+      {
+        gruppa: "kostyumy",
+        nazvanie: "Костюм Вектрон",
+        segment: "ПРЕМИУМ",
+        cena_min: "от 6 460 ₽",
+                varianty: [
+          {nazvanie: "куртка + брюки", cena: "6 460 ₽"},
+          {nazvanie: "куртка + полукомбинезон", cena: "6 960 ₽"}
+        ],
+        sostav: "Ткань \"Балтекс-2\" 65% полиэфир / 35% хлопок, плотность 240 гр/м2, ВО-пропитка",
+        cveta : [
+          {nazvanie: "Серый с чёрным и красным", kod: "#8a4a4a", foto: "vektron-grey-red.jpg"},
+          {nazvanie: "Хаки с чёрным и бежевым", kod: "#6b6a3a", foto: "vektron-haki.jpg"},
+          {nazvanie: "Васильковый", kod: "#6a8cbf", foto: "vektron-sin.jpg"},
+          {nazvanie: "Серый", kod: "#888", foto: "vektron-grey.jpg"}
+        ]
+      },
+      {
+        gruppa: "kostyumy",
+        nazvanie: "Костюм Драга",
+        segment: "ПРЕМИУМ",
+        cena_min: "от 5 683 ₽",
+                varianty: [
+          {nazvanie: "куртка + брюки", cena: "5 683 ₽"},
+          {nazvanie: "куртка + полукомбинезон", cena: "5 883 ₽"}
+        ],
+        sostav: "Ткань \"Смесовая\" 65% полиэфир / 35% хлопок, плотность 240 гр/м2, МВО-пропитка",
+        cveta: [
+          {nazvanie: "Васильковый с серым", kod: "#6a8cbf", foto: "draga-sin.jpg"},
+          {nazvanie: "Серый", kod: "#888", foto: "draga-grey.jpg"},
+          {nazvanie: "Серый с красным", kod: "#8a4a4a", foto: "draga-grey-red.jpg"}
+        ]
+      },
+      {
+        gruppa: "kostyumy",
+        nazvanie: "Костюм Вестгард",
+        segment: "ПРЕМИУМ",
+        cena_min: "5 800 ₽",
+        sostav: "Ткань \"Канвас\" 65% полиэфир / 35% хлопок, плотность 260 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Бежевый", kod: "#c8b088", foto: "west-bej.jpg"},
+          {nazvanie: "Серый", kod: "#888", foto: "west-grey.jpg"}
+        ]
+      },
+      {
+        gruppa: "kostyumy",
+        nazvanie: "Костюм Ховард",
+        segment: "ПРЕМИУМ",
+        cena_min: "от 5 672 ₽",
+        varianty: [
+          {nazvanie: "куртка + брюки", cena: "5 672 ₽"},
+          {nazvanie: "куртка + полукомбинезон", cena: "5 899 ₽"}
+        ],
+        sostav: "Ткань \"Смесовая\" 65% полиэфир / 35% хлопок, плотность 240 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#222", foto: "hovard.jpg"}
+        ]
+      },
+      {
+        gruppa: "kostyumy",
+        nazvanie: "Костюм женский Вектрон",
+        segment: "ПРЕМИУМ",
+        cena_min: "5 828 ₽",
+        sostav: "Ткань \"Смесовая\" 65% полиэфир / 35% хлопок, плотность 240 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Синий с васильковым", kod: "#2a4a7a", foto: "vektron-w-sin.jpg"},
+          {nazvanie: "Серый с красным", kod: "#8a4a4a", foto: "vektron-w-grey-red.jpg"},
+          {nazvanie: "Серый", kod: "#888", foto: "vektron-w-grey.jpg"}
+        ]
+      },
+
+      // ========== КУРТКИ ==========
+      {
+        gruppa: "kurtki",
+        nazvanie: "Куртка ProfLine Specialist",
+        segment: "СТАНДАРТ",
+        cena_min: "2 900 ₽",
+        sostav: "Ткань \"Смесовая\" 65% полиэфир / 35% хлопок, плотность 240 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Васильковый с тёмно-синим", kod: "#6a8cbf", foto: "kurtka-spec-blue.jpg"},
+          {nazvanie: "Бежевый с чёрным", kod: "#c8b088", foto: "kurtka-spec-brown.jpg"},
+          {nazvanie: "Чёрный", kod: "#222", foto: "kurtka-spec-black.jpg"},
+          {nazvanie: "Серый с чёрным", kod: "#888", foto: "kurtka-spec-grey.jpg"},
+          {nazvanie: "Красный с чёрным", kod: "#8a3a3a", foto: "kurtka-spec-red.jpg"}
+        ]
+      },
+      {
+        gruppa: "kurtki",
+        nazvanie: "Куртка женская ProfLine Specialist",
+        segment: "СТАНДАРТ",
+        cena_min: "2 900 ₽",
+        sostav: "Ткань \"Смесовая\" 65% полиэфир / 35% хлопок, плотность 240 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Синий с васильковым", kod: "#2a4a7a", foto: "kurtka-spec-w-blue.jpg"},
+          {nazvanie: "Серый с розовым", kod: "#b88a9a", foto: "kurtka-spec-w-pink.jpg"}
+        ]
+      },
+      {
+        gruppa: "kurtki",
+        nazvanie: "Куртка ProfLine Specialist (Премиум)",
+        segment: "ПРЕМИУМ",
+        cena_min: "3 700 ₽",
+        sostav: "Ткань \"Смесовая\" 65% полиэфир / 35% хлопок, плотность 240 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Коричневый с чёрным", kod: "#6b4a3a", foto: "kurtka-spec-brown-2.jpg"},
+          {nazvanie: "Циан с чёрным", kod: "#3a8a9a", foto: "kurtka-spec-blue-2.jpg"}
+        ]
+      },
+      {
+        gruppa: "kurtki",
+        nazvanie: "Куртка ProfLine Leader",
+        segment: "ПРЕМИУМ",
+        cena_min: "5 400 ₽",
+        sostav: "Ткань \"Софтшел\" 100% полиэфир, плотность 280 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Хаки с чёрным", kod: "#6b6a3a", foto: "ProfLineLeader-khaki.jpg"},
+          {nazvanie: "Серый с чёрным", kod: "#888", foto: "ProfLineLeader-grey.jpg"},
+          {nazvanie: "Синий с чёрным", kod: "#2a4a7a", foto: "ProfLineLeader-blue.jpg"}
+        ]
+      },
+      {
+        gruppa: "kurtki",
+        nazvanie: "Куртка Айкор",
+        segment: "ПРЕМИУМ",
+        cena_min: "4 440 ₽",
+        sostav: "Ткань \"Карелия\" 80% хлопок / 20% полиэфир, плотность 260 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Бежевый с чёрным", kod: "#c8b088", foto: "ikor-bej.jpg"},
+          {nazvanie: "Синий с чёрным", kod: "#2a4a7a", foto: "ikor-black.jpg"},
+          {nazvanie: "Серый с чёрным", kod: "#888", foto: "ikor-grey.jpg"}
+        ]
+      },
+      {
+        gruppa: "kurtki",
+        nazvanie: "Куртка Ридоф",
+        segment: "ПРЕМИУМ",
+        cena_min: "4 130 ₽",
+        sostav: "Ткань \"Канвас\" 40% полиэфир / 60% хлопок, плотность 270 гр/м2, МВО-пропитка",
+        cveta: [
+          {nazvanie: "Хаки с бежевым", kod: "#6b6a3a", foto: "ridoff.jpg"}
+        ]
+      },
+
+      // ========== БРЮКИ ==========
+      {
+        gruppa: "bryuki",
+        nazvanie: "Лигор",
+        segment: "ЭКОНОМ",
+        cena_min: "от 888 ₽",
+        varianty: [
+          {nazvanie: "брюки", cena: "888 ₽"},
+          {nazvanie: "полукомбинезон", cena: "1 265 ₽"}
+        ],
+        sostav: "Ткань \"Грета\" 65% полиэфир / 35% хлопок (+/-5%), плотность 210 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Синий", kod: "#2a4a7a", foto: "pants-ligor.jpg"}
+        ]
+      },
+      {
+        gruppa: "bryuki",
+        nazvanie: "ProfLine Specialist (женские)",
+        segment: "СТАНДАРТ",
+        cena_min: "от 2 264 ₽",
+        varianty: [
+          {nazvanie: "брюки", cena: "2 264 ₽"},
+          {nazvanie: "полукомбинезон", cena: "2 608 ₽"}
+        ],
+        sostav: "Ткань \"Смесовая\" 65% полиэфир / 35% хлопок, плотность 240 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Синий с васильковым", kod: "#2a4a7a", foto: "pants-w-spec-blue.jpg"},
+          {nazvanie: "Серый с розовым", kod: "#b88a9a", foto: "pants-w-spec-grey.jpg"}
+        ]
+      },
+      {
+        gruppa: "bryuki",
+        nazvanie: "ProfLine Specialist (мужские)",
+        segment: "СТАНДАРТ",
+        cena_min: "от 2 390 ₽",
+        varianty: [
+          {nazvanie: "брюки", cena: "2 390 ₽"},
+          {nazvanie: "полукомбинезон", cena: "2 700 ₽"}
+        ],
+        sostav: "Ткань \"Смесовая\" 65% полиэфир / 35% хлопок, плотность 240 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#222", foto: "pants-spec-black.jpg"},
+          {nazvanie: "Синий", kod: "#2a4a7a", foto: "pants-spec-blue.jpg"}
+        ]
+      },
+      {
+        gruppa: "bryuki",
+        nazvanie: "Брюки ProfLine Leader",
+        segment: "ПРЕМИУМ",
+        cena_min: "2 900 ₽",
+        sostav: "Ткань \"Софтшел\" 100% полиэфир, плотность 280 гр/м2, ВО-пропитка",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#222", foto: "pants-leader.jpg"}
+        ]
+      },
+      {
+        gruppa: "bryuki",
+        nazvanie: "Ридоф",
+        segment: "ПРЕМИУМ",
+        cena_min: "от 3 541 ₽",
+        varianty: [
+          {nazvanie: "брюки", cena: "3 541 ₽"},
+          {nazvanie: "полукомбинезон", cena: "3 775 ₽"}
+        ],
+        sostav: "Ткань \"Канвас\" 40% полиэфир / 60% хлопок, плотность 270 гр/м2, МВО-пропитка",
+        cveta: [
+          {nazvanie: "Хаки с бежевым", kod: "#6b6a3a", foto: "pants-ridoff.jpg"}
+        ]
+      },
+      {
+        gruppa: "bryuki",
+        nazvanie: "Айкор",
+        segment: "ПРЕМИУМ",
+        cena_min: "от 3 507 ₽",
+        varianty: [
+          {nazvanie: "брюки", cena: "3 507 ₽"},
+          {nazvanie: "полукомбинезон", cena: "3 800 ₽"}
+        ],
+        sostav: "Ткань \"Смесовая\" 60% хлопок / 37% полиэфир / 3% спандекс, плотность 270 гр/м2, МВО-пропитка",
+        cveta: [
+          {nazvanie: "Тёмно-синий с чёрным", kod: "#2a4a7a", foto: "pants-ikor-blue.jpg"},
+          {nazvanie: "Тёмно-серый с чёрным", kod: "#5a5a5a", foto: "pants-ikor-grey.jpg"}
+        ]
+      },
+      // ========== ОБУВЬ ==========
+      // ЭКОНОМ
+      {
+        gruppa: "obuv",
+        nazvanie: "Ботинки PROFLINE МП ПУ",
+        segment: "ЭКОНОМ",
+        cena_min: "1 900 ₽", // Сюда впиши цену
+        sostav: "Защитные свойства: Мун200, Нс, Мп, Нм, К20, Щ20, З, Ми, Сж, К, Щ",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#ccc", foto: "boots-profline-87488259.jpg"}
+        ]
+      },
+      {
+        gruppa: "obuv",
+        nazvanie: "Сапоги PROFLINE МП ПУ",
+        segment: "ЭКОНОМ",
+        cena_min: "2 664 ₽", // Сюда впиши цену
+        sostav: "Защитные свойства: Мун200, Нс, Нм, К20, Щ20, З, Ми, Сж, К, Щ",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#ccc", foto: "boots-profline-87488262.jpg"}
+        ]
+      },
+      {
+        gruppa: "obuv",
+        nazvanie: "Полуботинки МП ПУ ProSafe (арт.23)",
+        segment: "ЭКОНОМ",
+        cena_min: "от 2 300 ₽", // Сюда впиши цену
+        sostav: "Защитные свойства: Мун200, Нс, Нм, К20, Щ20, З, Ми, К, Щ",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#ccc", foto: "boots-prosafe-87472833.jpg"}
+        ]
+      },
+      {
+        gruppa: "obuv",
+        nazvanie: "Ботинки МП ПУ ProSafe (арт.12)",
+        segment: "ЭКОНОМ",
+        cena_min: "2 365 ₽", // Сюда впиши цену
+        sostav: "Защитные свойства: Мун200, Нс, Мп, Нм, К20, Щ20, З, Ми, К, Щ",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#ccc", foto: "boots-prosafe-87469627.jpg"}
+        ]
+      },
+
+      // СТАНДАРТ
+      {
+        gruppa: "obuv",
+        nazvanie: "Ботинки ProfLineSpecialist МП МС ПУ/ТПУ",
+        segment: "СТАНДАРТ",
+        cena_min: "2 690 ₽", // Сюда впиши цену
+        sostav: "Защитные свойства: Мун200, Нс, Мп, Нм, К20, Щ20, З, Ми, Сж, К, Щ",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#ccc", foto: "boots-specialist-87492871.jpg"}
+        ]
+      },
+      {
+        gruppa: "obuv",
+        nazvanie: "Полуботинки ProfLineSpecialist МП МС ПУ/ТПУ",
+        segment: "СТАНДАРТ",
+        cena_min: "2 550 ₽", // Сюда впиши цену
+        sostav: "Защитные свойства: Мун200, Нс, Мп, Нм, К20, Щ20, З, Ми, Сж, К, Щ",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#ccc", foto: "boots-specialist-87492455.jpg"}
+        ]
+      },
+      {
+        gruppa: "obuv",
+        nazvanie: "Сапоги ProfLineSpecialist МП МС ПУ/ТПУ",
+        segment: "СТАНДАРТ",
+        cena_min: "3 320 ₽", // Сюда впиши цену
+        sostav: "Защитные свойства: Мун200, Нс, Мп, Нм, К20, Щ20, З, Ми, Сж, К, Щ",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#ccc", foto: "boots-specialist-87492465.jpg"}
+        ]
+      },
+      {
+        gruppa: "obuv",
+        nazvanie: "Полуботинки текстильные ProfLineSpecialist КП ПУ/ПУ",
+        segment: "СТАНДАРТ",
+        cena_min: "2 850 ₽", // Сюда впиши цену
+        sostav: "Защитные свойства: Мун200, Мп, З, Ми, Сж",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#ccc", foto: "boots-specialist-87496895.jpg"}
+        ]
+      },
+      {
+        gruppa: "obuv",
+        nazvanie: "Полуботинки ProSafe КП КС ПУ/ПУ",
+        segment: "СТАНДАРТ",
+        cena_min: "3 800 ₽", // Сюда впиши цену
+        sostav: "Защитные свойства: Мун200 , Нс , Мп , Нм , К20 , Щ20 , З , К , Щ",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#ccc", foto: "boots-profline-87488258.jpg"}
+        ]
+      },
+      {
+        gruppa: "obuv",
+        nazvanie: "Кроссовки Скорпион старт ПУ-ТПУ Скорпион (арт.1407)",
+        segment: "СТАНДАРТ",
+        cena_min: "4 162 ₽", // Сюда впиши цену
+        sostav: "Защитные свойства: Нс, Нм, К20, Щ20, З, Ми, Сж",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#ccc", foto: "boots-scorpion-87476248.jpg"}
+        ]
+      },
+      {
+        gruppa: "obuv",
+        nazvanie: "Кроссовки Экшен ЭВА/Резина Скорпион (арт.1750)",
+        segment: "СТАНДАРТ",
+        cena_min: "4 960 ₽", // Сюда впиши цену
+        sostav: "Защитные свойства: З, Сж",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#ccc", foto: "boots-scorpion-87487895.jpg"}
+        ]
+      },
+
+      // ПРЕМИУМ
+      {
+        gruppa: "obuv",
+        nazvanie: "Полуботинки PROFLINE КП КС ПУ/ТПУ",
+        segment: "ПРЕМИУМ",
+        cena_min: "4 070", // Сюда впиши цену
+        sostav: "Защитные свойства: Мун200, Нс, Мп, Нм, К20, Щ20, З, Сж, К, Щ",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#ccc", foto: "boots-profline-87488268.jpg"}
+        ]
+      },
+
+            // ========== ТАКТИЧЕСКАЯ ОБУВЬ ==========
+      {
+        gruppa: "taktika", // Мы назовем группу так, чтобы она шла отдельно
+        nazvanie: "Ботинки WG2-19",
+        segment: "ПРЕМИУМ", // Раз сегментации нет, ставим Премиум (можно убрать, если не хочешь плашку)
+        cena_min: "6 140 ₽",
+        sostav: "Ботинки из натурального нубука с водонепроницаемой мембраной ВИДЖИ-TEX (от +5 до -10 °C).",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#ccc", foto: "WANNGO-WG2-19.jpg"}
+        ]
+      },
+      {
+        gruppa: "taktika",
+        nazvanie: "Ботинки WG2-22",
+        segment: "ПРЕМИУМ", 
+        cena_min: "5 140 ₽",
+        sostav: "Ботинки из натурального нубука с водонепроницаемой мембраной ВИДЖИ-TEX (от +10 до 0 °C).",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#ccc", foto: "WANNGO-WG2-22.jpg"}
+        ]
+      },
+      {
+        gruppa: "taktika",
+        nazvanie: "Ботинки WGH-03",
+        segment: "ПРЕМИУМ", 
+        cena_min: "7 100 ₽",
+        sostav: "Ботинки из плотного Оксфорда 1000D с дышащей мембраной ВИДЖИ-TEX — для охоты, рыбалки и походов в любую погоду.",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#ccc", foto: "WANNGO-WGH-03.jpg"}
+        ]
+      },
+      {
+  gruppa: "taktika",
+  nazvanie: "Ботинки Е-167",
+  segment: "ПРЕМИУМ",
+  cena_min: "8 400 ₽",
+  sostav: "Ботинки с водонепроницаемой мембраной. Двухслойная подошва облегчает вес ботинка, сохраняет тепло и снимает нагрузку во время ходьбы (от −5 до +15 °C).",
+  cveta: [
+    {nazvanie: "Чёрный", kod: "#ccc", foto: "ELKLAND-167.jpg"}
+  ]
+      },
+      {
+  gruppa: "taktika",
+  nazvanie: "Ботинки Е-182",
+  segment: "ПРЕМИУМ",
+  cena_min: "8 100 ₽",
+  sostav: "Тёплые ботинки для морозов до −30 °C: не промокают, не скользят на льду и мягко держат стопу на неровной дороге.",
+  cveta: [
+    {nazvanie: "Чёрный", kod: "#ccc", foto: "ELKLAND-182.jpg"}
+  ]
+      },
+      {
+  gruppa: "taktika",
+  nazvanie: "Ботинки Е-170",
+  segment: "ПРЕМИУМ",
+  cena_min: "7 400 ₽",
+  sostav: "Лёгкие летние треккинговые ботинки для жары до +30 °C: не промокают, ноги не потеют, стопа мягко держится на неровной дороге.",
+  cveta: [
+    {nazvanie: "Чёрный", kod: "#ccc", foto: "ELKLAND-170.jpg"}
+  ]
+      },
+            // ========== СИЗ ==========
+      {
+  gruppa: "siz",
+  nazvanie: "Каска защитная",
+  cena_min: "от 270 до 1 390 ₽",
+   cveta: [
+    {nazvanie: "Белая", kod: "#ffffff", foto: "kaska-white.jpg"},
+    {nazvanie: "Оранжевая", kod: "#e07a2e", foto: "kaska-orange.jpg"},
+    {nazvanie: "Жёлтая", kod: "#e0c020", foto: "kaska-yellow.jpg"},
+    {nazvanie: "Красная", kod: "#b33a3a", foto: "kaska-red.jpg"},
+    {nazvanie: "Зелёная", kod: "#5a7a3a", foto: "kaska-green.jpg"},
+    {nazvanie: "Синяя", kod: "#2a4a7a", foto: "kaska-blue.jpg"}
+  ]
+     },
+      {
+        gruppa: "siz",
+        nazvanie: "Каскетка защитная",
+        cena_min: "от 1 050 до 1 280 ₽",
+        cveta: [
+          {nazvanie: "Чёрная", kod: "#222", foto: "kasketka-black.jpg"},
+          {nazvanie: "Оранжевая", kod: "#e07a2e", foto: "kasketka-orange.jpg"},
+          {nazvanie: "Красная", kod: "#b33a3a", foto: "kasketka-red.jpg"},
+          {nazvanie: "Синяя", kod: "#2a4a7a", foto: "kasketka-blue.jpg"}
+        ]
+      },
+      {
+        gruppa: "siz",
+        nazvanie: "Очки открытые",
+        cena_min: "от 90 до 932 ₽",
+        cveta: [
+          {nazvanie: "Вариант 1", kod: "#ccc", foto: "glasses1.jpg"},
+          {nazvanie: "Вариант 2", kod: "#ccc", foto: "glasses2.jpg"},
+          {nazvanie: "Вариант 3", kod: "#ccc", foto: "glasses3.jpg"},
+          {nazvanie: "Вариант 4", kod: "#ccc", foto: "glasses4.jpg"}
+        ]
+      },
+      {
+        gruppa: "siz",
+        nazvanie: "Очки закрытые",
+        cena_min: "от 320 до 2 380 ₽",
+        cveta: [
+          {nazvanie: "Вариант 1", kod: "#ccc", foto: "glasses5.jpg"},
+          {nazvanie: "Вариант 2", kod: "#ccc", foto: "glasses6.jpg"},
+          {nazvanie: "Вариант 3", kod: "#ccc", foto: "glasses7.jpg"}
+        ]
+      },
+      {
+        gruppa: "siz",
+        nazvanie: "Маска сварщика",
+        cena_min: "от 840 ₽",
+        cveta: [
+          {nazvanie: "Чёрная", kod: "#222", foto: "mask.jpg"}
+        ]
+      },
+      {
+        gruppa: "siz",
+        nazvanie: "Щиток защитный лицевой",
+        cena_min: "от 750 до 2 010 ₽",
+        cveta: [
+          {nazvanie: "Прозрачный", kod: "#dde", foto: "schitok.jpg"}
+        ]
+      },
+      {
+        gruppa: "siz",
+        nazvanie: "Респиратор",
+        cena_min: "от 30 до 160 ₽",
+        cveta: [
+          {nazvanie: "Вариант 1", kod: "#ccc", foto: "respirator1.jpg"},
+          {nazvanie: "Вариант 2", kod: "#ccc", foto: "respirator2.jpg"}
+        ]
+      },
+      {
+        gruppa: "siz",
+        nazvanie: "Комбинезон одноразовый «Каспер»",
+        cena_min: "350 ₽",
+        cveta: [
+          {nazvanie: "Белый", kod: "#fff", foto: "kasper.jpg"}
+        ]
+      },
+      {
+        gruppa: "siz",
+        nazvanie: "Перчатки для защиты от механических воздействий",
+        cena_min: "от 37 до 480 ₽",
+        cveta: [
+          {nazvanie: "Вариант 1", kod: "#ccc", foto: "gloves-hb-1.jpg"},
+          {nazvanie: "Вариант 2", kod: "#ccc", foto: "gloves-hb-2.jpg"},
+          {nazvanie: "Вариант 3", kod: "#ccc", foto: "gloves-hb-3.jpg"},
+          {nazvanie: "Вариант 4", kod: "#ccc", foto: "gloves-hb-4.jpg"}
+        ]
+      },
+      {
+        gruppa: "siz",
+        nazvanie: "Перчатки маслобензостойкие",
+        cena_min: "от 174 до 1 030 ₽",
+        cveta: [
+          {nazvanie: "Вариант 1", kod: "#ccc", foto: "gloves-mb-1.jpg"},
+          {nazvanie: "Вариант 2", kod: "#ccc", foto: "gloves-mb-3.jpg"},
+          {nazvanie: "Вариант 3", kod: "#ccc", foto: "gloves-mb-2.jpg"}
+        ]
+      },
+      {
+        gruppa: "siz",
+        nazvanie: "Перчатки для защиты от химических воздействий",
+        cena_min: "от 115 до 2 390 ₽",
+        cveta: [
+          {nazvanie: "Вариант 1", kod: "#ccc", foto: "gloves-him-1.jpg"},
+          {nazvanie: "Вариант 2", kod: "#ccc", foto: "gloves-him-2.jpg"},
+          {nazvanie: "Вариант 3", kod: "#ccc", foto: "gloves-him-3.jpg"}
+        ]
+      },
+      {
+        gruppa: "siz",
+        nazvanie: "Перчатки для защиты от повышенных температур",
+        cena_min: "от 470 до 2 610 ₽",
+        cveta: [
+          {nazvanie: "Вариант 1", kod: "#ccc", foto: "gloves-hot-1.jpg"},
+          {nazvanie: "Вариант 2", kod: "#ccc", foto: "gloves-hot-3.jpg"},
+          {nazvanie: "Вариант 3", kod: "#ccc", foto: "gloves-hot-2.jpg"}
+        ]
+      },
+      {
+        gruppa: "siz",
+        nazvanie: "Перчатки для защиты от пониженных температур",
+        cena_min: "от 115 до 1 990 ₽",
+        cveta: [
+          {nazvanie: "Вариант 1", kod: "#ccc", foto: "gloves-cold-1.jpg"},
+          {nazvanie: "Вариант 2", kod: "#ccc", foto: "gloves-cold-3.jpg"},
+          {nazvanie: "Вариант 3", kod: "#ccc", foto: "gloves-cold-4.jpg"},
+          {nazvanie: "Вариант 4", kod: "#ccc", foto: "gloves-cold-2.jpg"}
+        ]
+      },
+      {
+        gruppa: "siz",
+        nazvanie: "Рукавицы",
+        cena_min: "от 66 до 1 365 ₽",
+        cveta: [
+          {nazvanie: "Вариант 1", kod: "#ccc", foto: "gloves-1.jpg"},
+          {nazvanie: "Вариант 2", kod: "#ccc", foto: "gloves-2.jpg"},
+          {nazvanie: "Вариант 3", kod: "#ccc", foto: "gloves-3.jpg"},
+          {nazvanie: "Вариант 4", kod: "#ccc", foto: "gloves-4.jpg"}
+        ]
+      },
+             // ========== Медицинские халаты ==========
+      {
+        gruppa: "med-halaty",
+        nazvanie: "Халат Стандарт",
+        segment: "ЭКОНОМ",
+        cena_min: "1 600 ₽",
+        sostav: "Ткань «ТиСи» 65% полиэфир / 35% хлопок, плотность 120 гр/м².",
+        cveta: [
+          {nazvanie: "Белый", kod: "#ccc", foto: "halat-standart.jpg"}
+        ]
+      },
+      {
+        gruppa: "med-halaty",
+        nazvanie: "Халат мужской Классика",
+        segment: "ЭКОНОМ",
+        cena_min: "1 750 ₽",
+        sostav: "Ткань «ТиСи» 65% полиэфир / 35% хлопок, плотность 120 гр/м².",
+        cveta: [
+          {nazvanie: "Белый", kod: "#ccc", foto: "halat-man.jpg"}
+        ]
+      },
+      {
+        gruppa: "med-halaty",
+        nazvanie: "Халат Ольга",
+        segment: "СТАНДАРТ",
+        cena_min: "1 909 ₽",
+        sostav: "Ткань «ТиСи» 65% полиэфир / 35% хлопок, плотность 120 гр/м².",
+        cveta: [
+          {nazvanie: "Белый", kod: "#ccc", foto: "halat-olga.jpg"}
+        ]
+      },
+      {
+        gruppa: "med-halaty",
+        nazvanie: "Халат 2-78",
+        segment: "СТАНДАРТ",
+        cena_min: "2 072 ₽",
+        sostav: "Ткань «ТиСи» 65% полиэфир / 35% хлопок, плотность 120 гр/м², ВО-пропитка.",
+        cveta: [
+          {nazvanie: "Белый", kod: "#ccc", foto: "278.jpg"}
+        ]
+      },
+      {
+        gruppa: "med-halaty",
+        nazvanie: "Халат Сансара",
+        segment: "ПРЕМИУМ",
+        cena_min: "2 060 ₽",
+        sostav: "Ткань «Оптима» 65% полиэфир / 35% хлопок, плотность 160 гр/м², ВО-пропитка.",
+        cveta: [
+          {nazvanie: "Белый", kod: "#ccc", foto: "halat-sansara.jpg"}
+        ]
+      },
+      {
+        gruppa: "med-halaty",
+        nazvanie: "Халат 2-42",
+        segment: "ПРЕМИУМ",
+        cena_min: "2 800 ₽",
+        sostav: "Ткань «ТиСи» 65% полиэфир / 35% хлопок.",
+        cveta: [
+          {nazvanie: "Белый", kod: "#ccc", foto: "halat-2-42.webp"}
+        ]
+      },
+                  // ========== Медицинские костюмы ==========
+       
+      {
+        gruppa: "med-kostyumy",
+        nazvanie: "Костюм хирурга",
+        segment: "ЭКОНОМ",
+        cena_min: "от 1 776 ₽",
+        sostav: "Ткань «ТиСи» 65% полиэфир / 35% хлопок, плотность 120 гр/м².",
+        cveta: [
+          {nazvanie: "Синий", kod: "#2a4a7a", foto: "hirurg-2.jpg"},
+          {nazvanie: "Зелёный", kod: "#5a7b3a", foto: "hirurg.jpg"}
+        ]
+      },
+      {
+        gruppa: "med-kostyumy",
+        nazvanie: "Костюм Ника",
+        segment: "СТАНДАРТ",
+        cena_min: "2 753 ₽",
+        sostav: "Ткань «ТиСи» 65% полиэфир / 35% хлопок, плотность 120 гр/м².",
+        cveta: [
+          {nazvanie: "Розовый/синий", kod: "#d68aa0", foto: "nika-1.jpg"},
+          {nazvanie: "Бирюзовый/синий", kod: "#3aa8a8", foto: "nika-2.jpg"}
+        ]
+      },
+      {
+        gruppa: "med-kostyumy",
+        nazvanie: "Костюм Арина",
+        segment: "СТАНДАРТ",
+        cena_min: "от 1 998 ₽",
+        sostav: "Ткань «ТиСи» 65% полиэфир / 35% хлопок, плотность 120 гр/м².",
+        cveta: [
+          {nazvanie: "Сиреневый", kod: "#c4a4c4", foto: "simple-1.jpg"},
+          {nazvanie: "Мятный/серый", kod: "#a8d8c8", foto: "simple-2.jpg"},
+          {nazvanie: "Голубой/синий", kod: "#8ab4d8", foto: "simple-3.jpg"},
+          {nazvanie: "Бежевый/чёрный", kod: "#d8c8a8", foto: "simple-4.jpg"}
+        ]
+      },
+      {
+        gruppa: "med-kostyumy",
+        nazvanie: "Костюм Ольга",
+        segment: "СТАНДАРТ",
+        cena_min: "2 780 ₽",
+        sostav: "Ткань «ТиСи» 65% полиэфир / 35% хлопок, плотность 120 гр/м².",
+        cveta: [
+          {nazvanie: "Белый", kod: "#ccc", foto: "olga.jpg"}
+        ]
+      },
+      {
+        gruppa: "med-kostyumy",
+        nazvanie: "Костюм 4-71",
+        segment: "СТАНДАРТ",
+        cena_min: "2 315 ₽",
+        sostav: "Ткань «ТиСи» 65% полиэфир / 35% хлопок, плотность 120 гр/м².",
+        cveta: [
+          {nazvanie: "Серо-голубой", kod: "#8a9eb4", foto: "4-71.webp"},
+          {nazvanie: "Темно-синий", kod: "#1e2f5c", foto: "4-71.2.webp"}
+        ]
+      },
+      {
+        gruppa: "med-kostyumy",
+        nazvanie: "Костюм Марго",
+        segment: "ПРЕМИУМ",
+        cena_min: "2 930 ₽",
+        sostav: "Ткань «Прима» 45% полиэфир / 55% хлопок, плотность 145 гр/м², ВО-пропитка.",
+        cveta: [
+          {nazvanie: "Белый", kod: "#ccc", foto: "city.jpg"}
+        ]
+      },
+
+            // ========== ФОРМА МВД ==========
+      {
+        gruppa: "mvd",
+        nazvanie: "Рубашка форменная женская с коротким рукавом",
+        cena_min: "1 850 ₽",
+        cveta: [
+          {nazvanie: "Белая", kod: "#fff", foto: "mvd-rubashka-w-bel-kor-1.jpg"},
+          {nazvanie: "Голубая", kod: "#9cc", foto: "mvd-rubashka-w-gol-kor-1.jpg"},
+        ]
+      },
+      {
+        gruppa: "mvd",
+        nazvanie: "Рубашка форменная женская с длинным рукавом",
+        cena_min: "1 900 ₽",
+        cveta: [
+          {nazvanie: "Белая", kod: "#fff", foto: "mvd-rubashka-w-bel-dl-1.jpg"},
+          {nazvanie: "Голубая", kod: "#9cc", foto: "mvd-rubashka-w-gol-dl-1.jpg"},
+        ]
+      },
+      {
+        gruppa: "mvd",
+        nazvanie: "Рубашка форменная мужская с коротким рукавом",
+        cena_min: "1 850 ₽",
+        cveta: [
+          {nazvanie: "Белая", kod: "#fff", foto: "mvd-rubashka-m-kor-2.jpg"},
+          {nazvanie: "Голубая", kod: "#9cc", foto: "mvd-rubashka-m-kor-1.jpg"}
+        ]
+      },
+      {
+        gruppa: "mvd",
+        nazvanie: "Рубашка форменная мужская с длинным рукавом",
+        cena_min: "1 900 ₽",
+        cveta: [
+          {nazvanie: "Белая", kod: "#fff", foto: "mvd-rubashka-m-dl-2.jpg"},
+          {nazvanie: "Голубая", kod: "#9cc", foto: "mvd-rubashka-m-dl-1.jpg"}
+        ]
+      },
+      {
+        gruppa: "mvd",
+        nazvanie: "Брюки форменные мужские без канта",
+        cena_min: "2 160 ₽",
+        cveta: [
+          {nazvanie: "Фото 1", kod: "#ccc", foto: "mvd-bryuki-m-bez-1.jpg.JPG"}
+        ]
+      },
+      {
+        gruppa: "mvd",
+        nazvanie: "Брюки форменные мужские с кантом",
+        cena_min: "2 160 ₽",
+        cveta: [
+       {nazvanie: "Фото 2", kod: "#ccc", foto: "mvd-bryuki-m-kant-2.jpg"}
+        ]
+      },
+      {
+        gruppa: "mvd",
+        nazvanie: "Галстук Полиция",
+        cena_min: "450 ₽",
+        cveta: [
+          {nazvanie: "Фото 1", kod: "#ccc", foto: "mvd-galstuk-1.jpg"}
+        ]
+      },
+      {
+        gruppa: "mvd",
+        nazvanie: "Куртка форменная женская нового образца",
+        cena_min: "4 200 ₽",
+        cveta: [
+          {nazvanie: "Фото 1", kod: "#ccc", foto: "mvd-kurtka-w-1.jpg"}
+        ]
+      },
+      {
+        gruppa: "mvd",
+        nazvanie: "Брюки форменные женские с кантом",
+        cena_min: "2 100 ₽",
+        cveta: [
+          {nazvanie: "Фото 1", kod: "#ccc", foto: "mvd-bryuki-w-kant-1.jpg"},
+          {nazvanie: "Фото 3", kod: "#ccc", foto: "mvd-bryuki-w-kant-3.jpg"}
+        ]
+      },
+      {
+        gruppa: "mvd",
+        nazvanie: "Брюки форменные женские без канта",
+        cena_min: "2 050 ₽",
+        cveta: [
+          {nazvanie: "Фото 1", kod: "#ccc", foto: "mvd-bryuki-w-bez-1.jpg"},
+        ]
+      },
+      {
+        gruppa: "mvd",
+        nazvanie: "Юбка форменная модельная",
+        cena_min: "1 850 ₽",
+        cveta: [
+          {nazvanie: "Фото 1", kod: "#ccc", foto: "mvd-yubka-1.jpg"},
+        ]
+      },
+      {
+        gruppa: "mvd",
+        nazvanie: "Платье форменное София",
+        cena_min: "3 700 ₽",
+        cveta: [
+          {nazvanie: "Фото 1", kod: "#ccc", foto: "mvd-plate-sofia-1.jpg"},
+          {nazvanie: "Фото 2", kod: "#ccc", foto: "mvd-plate-sofia-2.jpg"},
+          {nazvanie: "Фото 3", kod: "#ccc", foto: "mvd-plate-sofia-3.jpg"}
+        ]
+      },
+      {
+        gruppa: "mvd",
+        nazvanie: "Платье уставное",
+        cena_min: "3 900 ₽",
+        cveta: [
+          {nazvanie: "Фото 1", kod: "#ccc", foto: "mvd-plate-ustav-1.jpg"},
+          {nazvanie: "Фото 2", kod: "#ccc", foto: "mvd-plate-ustav-2.jpg"}
+        ]
+      },
+      {
+        gruppa: "mvd",
+        nazvanie: "Свитер форменный",
+        cena_min: "2 750 ₽",
+        cveta: [
+          {nazvanie: "Фото 1", kod: "#ccc", foto: "mvd-sviter-1.jpg"},
+          {nazvanie: "Фото 2", kod: "#ccc", foto: "mvd-sviter-2.jpg"}
+        ]
+      },
+      {
+        gruppa: "mvd",
+        nazvanie: "Поло Полиция нового образца",
+        cena_min: "2 200 ₽",
+        cveta: [
+          {nazvanie: "Фото 1", kod: "#ccc", foto: "mvd-polo-1.jpg"}
+        ]
+      },
+
+            // ========== ОДЕЖДА ПО СФЕРАМ УСЛУГ ==========
+      {
+        gruppa: "services",
+        nazvanie: "Костюм охранника",
+        cena_min: "3 699 ₽",
+        sostav: "Ткань «Грета» 65% полиэфир / 35% хлопок (+/-5%), плотность 210 гр/м², ВО-пропитка.",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#ccc", foto: "guard.jpg"}
+        ]
+      },
+      {
+        gruppa: "services",
+        nazvanie: "Костюм охранника зимний",
+        cena_min: "6 549 ₽",
+        sostav: "Ткань «Оксфорд» 100% полиэстер, плотность 80–90 гр/м², ВО-пропитка.",
+        cveta: [
+          {nazvanie: "Чёрный", kod: "#ccc", foto: "guard-winter.jpg"}
+        ]
+      },
+      {
+        gruppa: "services",
+        nazvanie: "Рубашка охранника",
+        cena_min: "от 1 898 ₽",
+        varianty: [
+          {nazvanie: "с коротким рукавом", cena: "1 898 ₽"},
+          {nazvanie: "с длинным рукавом", cena: "2 197 ₽"}
+        ],
+        sostav: "Ткань «ТиСи» 65% полиэфир / 35% хлопок, плотность 120 гр/м².",
+        cveta: [
+          {nazvanie: "Короткий рукав", kod: "#ccc", foto: "guard-short.jpg"},
+          {nazvanie: "Длинный рукав", kod: "#ccc", foto: "guard-long.jpg"}
+        ]
+      },
+      {
+        gruppa: "services",
+        nazvanie: "Костюм София",
+        segment: "ЭКОНОМ",
+        cena_min: "2 342 ₽",
+        sostav: "Ткань «ТиСи» 65% полиэфир / 35% хлопок, плотность 120 гр/м².",
+        cveta: [
+          {nazvanie: "Цвет", kod: "#ccc", foto: "sofi.jpg"}
+        ]
+      },
+      {
+        gruppa: "services",
+        nazvanie: "Костюм Магнолия",
+        segment: "СТАНДАРТ",
+        cena_min: "2 690 ₽",
+        sostav: "Ткань «ТиСи» 65% полиэфир / 35% хлопок, плотность 120 гр/м².",
+        cveta: [
+          {nazvanie: "Морская волна", kod: "#5ab0a0", foto: "magnolia-seawave.jpg"},
+          {nazvanie: "Серый", kod: "#888", foto: "magnolia-grey.jpg"},
+          {nazvanie: "Синий", kod: "#2a4a7a", foto: "magnolia-blue.jpg"}
+        ]
+      },
+      {
+        gruppa: "services",
+        nazvanie: "Костюм Вера",
+        segment: "СТАНДАРТ",
+        cena_min: "2 353 ₽",
+        sostav: "Ткань «ТиСи» 65% полиэфир / 35% хлопок, плотность 120 гр/м².",
+        cveta: [
+          {nazvanie: "Сиреневый", kod: "#b88ad0", foto: "vera-siren.jpg"},
+          {nazvanie: "Синий", kod: "#2a4a7a", foto: "vera-blue.jpg"},
+          {nazvanie: "Васильковый", kod: "#6a8cbf", foto: "vera-vas.jpg"}
+        ]
+      },
+      {
+        gruppa: "services",
+        nazvanie: "Халат Лена",
+        segment: "ЭКОНОМ",
+        cena_min: "1 322 ₽",
+        sostav: "Ткань «Габардин» 100% полиэфир, плотность 160 гр/м².",
+        cveta: [
+          {nazvanie: "Синий", kod: "#2a4a7a", foto: "lena-blue.jpg"},
+          {nazvanie: "Васильковый", kod: "#6a8cbf", foto: "lena-vas.jpg"}
+        ]
+      },
+      {
+        gruppa: "services",
+        nazvanie: "Фартук-сарафан Света",
+        segment: "ЭКОНОМ",
+        cena_min: "962 ₽",
+        sostav: "Ткань «Габардин» 100% полиэфир, плотность 160 гр/м².",
+        cveta: [
+          {nazvanie: "Цвет", kod: "#ccc", foto: "sveta.jpg"}
+        ]
+      },
+      {
+        gruppa: "services",
+        nazvanie: "Фартук-сарафан Марго",
+        segment: "СТАНДАРТ",
+        cena_min: "1 080 ₽",
+        sostav: "Ткань «ТиСи» 65% полиэфир / 35% хлопок, плотность 120 гр/м².",
+        cveta: [
+          {nazvanie: "Коричневый/бежевый", kod: "#8b5a2b", foto: "margo-brown.jpg"},
+          {nazvanie: "Синий", kod: "#2a4a7a", foto: "margo-blue.jpg"},
+          {nazvanie: "Бордовый/бежевый", kod: "#7a2b3a", foto: "margo-red.jpg"}
+        ]
+      },
+      {
+        gruppa: "services",
+        nazvanie: "Костюм пекаря",
+        segment: "ЭКОНОМ",
+        cena_min: "1 750 ₽",
+        sostav: "Ткань «Бязь ГОСТ» 100% хлопок, плотность 145 гр/м².",
+        cveta: [
+          {nazvanie: "Цвет", kod: "#ccc", foto: "baker.jpg"}
+        ]
+      },
+      {
+        gruppa: "services",
+        nazvanie: "Костюм повара Гурман",
+        segment: "СТАНДАРТ",
+        cena_min: "от 2 831 ₽",
+        komplekt: "китель, брюки, фартук, колпак",
+        sostav: "Ткань «ТиСи» 65% полиэфир / 35% хлопок, плотность 120 гр/м².",
+        cveta: [
+          {nazvanie: "Белый/чёрный", kod: "#ccc", foto: "gurman-1.jpg"},
+          {nazvanie: "Белый/бордовый", kod: "#7a2b3a", foto: "gurman-2.jpg"}
+        ]
+      },
+      {
+        gruppa: "services",
+        nazvanie: "Костюм повара Виктор",
+        segment: "СТАНДАРТ",
+        cena_min: "2 530 ₽",
+        komplekt: "китель, брюки, колпак",
+        sostav: "Ткань «ТиСи» 65% полиэфир / 35% хлопок, плотность 120 гр/м².",
+        cveta: [
+          {nazvanie: "Цвет", kod: "#ccc", foto: "viktor.jpg"}
+        ]
+      },
+            // ========== АКТИВНЫЙ ОТДЫХ ==========
+      {
+        gruppa: "active",
+        nazvanie: "Костюм Вожак Твил",
+        cena_min: "от 4 240 ₽", 
+        sostav: "Ткань «Твил» 51% полиэфир / 49% хлопок, плотность 220 гр/м².",
+        cveta: [
+          {nazvanie: "Цвет", kod: "#ccc", foto: "vozhak-tvil.webp"}
+        ]
+      },
+      {
+        gruppa: "active",
+        nazvanie: "Костюм Антиклещ",
+        cena_min: "4 790 ₽", 
+        sostav: "Ткань «Рип Стоп» 80% полиэфир / 20% хлопок, плотность 185 гр/м².", 
+        cveta: [
+          {nazvanie: "Цвет", kod: "#ccc", foto: "antiklesh.webp"}
+        ]
+      },
+      {
+        gruppa: "active",
+        nazvanie: "Костюм Вожак RS210",
+        cena_min: "4 850 ₽", 
+        sostav: "Ткань «Рип Стоп» 80% полиэфир / 20% хлопок, плотность 210 гр/м².", 
+        cveta: [
+          {nazvanie: "Цвет", kod: "#ccc", foto: "vozhak-rs210.webp"}
+        ]
+      },
+      {
+        gruppa: "active",
+        nazvanie: "Костюм Новатор",
+        cena_min: "6 600 ₽", 
+        sostav: "Ткань «Рип Стоп» 80% полиэфир / 20% хлопок, плотность 210 гр/м².", 
+        cveta: [
+          {nazvanie: "Цвет", kod: "#ccc", foto: "novator.webp"}
+        ]
+      },
+      {
+        gruppa: "active",
+        nazvanie: "Костюм Форест Канвас",
+        cena_min: "7 300 ₽", 
+        sostav: "Ткань «Канвас» 100% хлопок.", 
+        cveta: [
+          {nazvanie: "Цвет", kod: "#ccc", foto: "forest-canvas.webp"}
+        ]
+      },
+      {
+        gruppa: "active",
+        nazvanie: "Костюм демисезонный Вожак полофлис",
+        cena_min: "5 217 ₽",
+        sostav: "Ткань «Полофлис» 100% полиэфир. Температурный режим: до 0 °C.",
+        cveta: [
+          {nazvanie: "Цвет", kod: "#ccc", foto: "poloflis.webp"}
+        ]
+      }, 
+      {
+        gruppa: "active",
+        nazvanie: "Костюм демисезонный Форест Софтшелл",
+        cena_min: "7 856 ₽",
+        sostav: "Ткань «Софтшелл» 94% полиэфир / 6% спандекс. Температурный режим: до −5 °C.",
+        cveta: [
+          {nazvanie: "Олива", kod: "#6b6a3a", foto: "forest-soft-oliva.webp"},
+          {nazvanie: "Синий", kod: "#2a4a7a", foto: "forest-soft-blue.webp"}
+        ]
+      },
+      {
+        gruppa: "active",
+        nazvanie: "Костюм зимний Горка",
+        cena_min: "12 486 ₽",
+        sostav: "Ткань «Исландия» 80% полиэфир / 20% хлопок. Температурный режим: до −40 °C.",
+        cveta: [
+          {nazvanie: "Цвет", kod: "#ccc", foto: "gorka-islandia.webp"}
+        ]
+      },
+      {
+        gruppa: "active",
+        nazvanie: "Костюм Алтай",
+        cena_min: "10 900 ₽",
+        sostav: "Ткань «Таслан» 100% полиэфир. Температурный режим: до −30 °C.",
+        cveta: [
+          {nazvanie: "Цвет", kod: "#ccc", foto: "altai.jpg"}
+        ]
+      },
+    ]
+      
+       // ==========================================
+    // 2. ГЕНЕРАТОР КАРТОЧЕК
+    // ==========================================
+       var cvetSegmenta = {
+      "ЭКОНОМ": {bg: "var(--eco-bg)", text: "var(--eco-text)"},
+      "СТАНДАРТ": {bg: "var(--std-bg)", text: "var(--std-text)"},
+      "ПРЕМИУМ": {bg: "var(--prem-bg)", text: "var(--prem-text)"}
+    };
+
+    tovary.forEach(function(tovar, index) {
+      var setka = document.getElementById('setka-' + tovar.gruppa);
+      if (!setka) return;
+
+      var cvetaHTML = '';
+      var fotyHTML = '';
+      
+      // Генерируем фото и кнопки-цвета
+      // Проверяем, есть ли среди цветов реально разные (не все "#ccc")
+      var estRaznyeCveta = false;
+      for (var ci = 0; ci < tovar.cveta.length; ci++) {
+        if (tovar.cveta[ci].kod !== "#ccc" && tovar.cveta[ci].kod !== "#eee") {
+          estRaznyeCveta = true;
+          break;
+        }
+      }
+
+      tovar.cveta.forEach(function(cvet, i) {
+        var display = (i === 0) ? 'block' : 'none';
+        var borderStyle = (i === 0) ? 'border:2px solid #b35c2e;' : 'border:2px solid #ccc;';
+        
+        fotyHTML += `<img class="karusel-foto" src="${cvet.foto}" alt="${tovar.nazvanie} - ${cvet.nazvanie}" style="width:100%; height:450px; object-fit:contain; background:#ffffff; display:${display};">`;
+        
+        // Кружки выводим только если цвета реально разные
+        if (estRaznyeCveta) {
+          cvetaHTML += `<span class="karusel-tochka" title="${cvet.nazvanie}" style="cursor:pointer; display:inline-block; width:16px; height:16px; border-radius:50%; background:${cvet.kod}; vertical-align:middle; ${borderStyle}"></span>`;
+        }
+      });
+
+      // Генерируем варианты
+      var variantyHTML = '';
+      if (tovar.varianty && tovar.varianty.length > 0) {
+        variantyHTML = '<p style="margin:0 0 10px; font-size:13px; color:var(--text-muted); line-height:1.7;"><strong style="color:var(--text);">Комплект:</strong><br>';
+        tovar.varianty.forEach(function(v) {
+          variantyHTML += `<span style="padding-left:12px;">${v.nazvanie} — ${v.cena}</span><br>`;
+        });
+        variantyHTML += '</p>';
+      }
+
+            var seg = cvetSegmenta[tovar.segment] || cvetSegmenta["ЭКОНОМ"];
+
+      // Стрелки показываем только если фото больше одного
+      var strelkiHTML = '';
+      if (tovar.cveta.length > 1) {
+        strelkiHTML = `
+          <span class="karusel-nazad" style="position:absolute; left:8px; top:50%; transform:translateY(-50%); background:rgba(255,255,255,0.85); color:#2b2b2b; width:36px; height:36px; line-height:36px; text-align:center; border-radius:50%; cursor:pointer; font-size:20px; font-weight:bold; user-select:none; box-shadow:0 2px 6px rgba(0,0,0,0.15); z-index:2;">‹</span>
+          <span class="karusel-vpered" style="position:absolute; right:8px; top:50%; transform:translateY(-50%); background:rgba(255,255,255,0.85); color:#2b2b2b; width:36px; height:36px; line-height:36px; text-align:center; border-radius:50%; cursor:pointer; font-size:20px; font-weight:bold; user-select:none; box-shadow:0 2px 6px rgba(0,0,0,0.15); z-index:2;">›</span>
+        `;
+      }
+
+      // Собираем всю карточку
+      var card = document.createElement('div');
+      card.className = 'tovar';
+      card.style.cssText = "background:var(--card); border:1px solid var(--border); border-radius:8px; overflow:hidden;";
+            card.innerHTML = `
+        <div class="karusel" style="position:relative;">
+          ${strelkiHTML}
+          ${fotyHTML}
+        </div>
+        <div style="padding:16px;">
+                    ${tovar.segment ? `<span style="display:inline-block; background:${seg.bg}; color:${seg.text}; font-size:12px; padding:2px 8px; border-radius:4px; margin-bottom:8px;">${tovar.segment}</span>` : ''}
+          <h3 style="margin:0 0 8px; font-size:17px;">${tovar.nazvanie}</h3>
+          <p style="margin:0 0 10px; font-size:18px; font-weight:bold; color:var(--accent);">${tovar.cena_min}</p>
+          ${variantyHTML}
+                    ${cvetaHTML ? '<p style="margin:0 0 10px; font-size:13px; color:var(--text-muted);">Цвета: ' + cvetaHTML + '</p>' : ''}
+          ${tovar.komplekt ? `
+          <p style="margin:0 0 8px; font-size:13px; color:var(--text-muted); line-height:1.5;">
+            <strong style="color:var(--text);">Комплект:</strong> ${tovar.komplekt}
+          </p>` : ''}
+          ${tovar.sostav ? `
+          <p style="margin:0; font-size:13px; color:var(--text-muted); line-height:1.5;">
+            <strong style="color:var(--text);">${tovar.gruppa === 'obuv' ? 'Защита' : 'Состав'}:</strong> 
+            ${tovar.gruppa === 'obuv' ? tovar.sostav.replace('Защитные свойства: ', '') : tovar.sostav}
+          </p>` : ''}  
+        </div>
+      `;
+
+      setka.appendChild(card);
+    });
+
+    // ==========================================
+    // 3. ДВИЖОК КАРУСЕЛИ (тот же, что был)
+    // ==========================================
+    var vseTovary = document.querySelectorAll('.tovar');
+    for (var k = 0; k < vseTovary.length; k++) {
+      (function(tovar) {
+        var karusel = tovar.querySelector('.karusel');
+        if (!karusel) return;
+        var foto = karusel.querySelectorAll('.karusel-foto');
+        var tochki = tovar.querySelectorAll('.karusel-tochka');
+        var vpered = karusel.querySelector('.karusel-vpered');
+        var nazad = karusel.querySelector('.karusel-nazad');
+        var nomer = 0;
+
+        function pokazat(n) {
+          nomer = n;
+          for (var i = 0; i < foto.length; i++) foto[i].style.display = (i === n) ? 'block' : 'none';
+          for (var j = 0; j < tochki.length; j++) tochki[j].style.borderColor = (j === n) ? '#b35c2e' : '#ccc';
+        }
+        if (vpered) vpered.onclick = function() { pokazat(nomer + 1 >= foto.length ? 0 : nomer + 1); };
+        if (nazad) nazad.onclick = function() { pokazat(nomer - 1 < 0 ? foto.length - 1 : nomer - 1); };
+        for (var t = 0; t < tochki.length; t++) {
+          (function(index, tochka) { 
+            tochka.onclick = function() { 
+              pokazat(index); 
+              // Принудительно подсвечиваем нужный кружок
+              for (var j = 0; j < tochki.length; j++) {
+                tochki[j].style.borderColor = (j === index) ? '#b35c2e' : '#ccc';
+              }
+            }; 
+          })(t, tochki[t]);
+        }
+      })(vseTovary[k]);
+    }
+  </script>
+  <script>
+    // Показ кнопки «наверх» при прокрутке
+    var knopka = document.getElementById('knopka-naverh');
+    if (knopka) {
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 400) {
+          knopka.style.display = 'block';
+        } else {
+          knopka.style.display = 'none';
+        }
+      });
+      knopka.addEventListener('click', function(e) {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+  </script>
+</body>
+</html>
