@@ -2,6 +2,7 @@
 <html lang="ru" style="scroll-behavior:smooth;">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Кузнецкий рабочий — магазин спецодежды в Новокузнецке</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,6 +33,77 @@
     #kostyumy, #kurtki, #bryuki, #obuv-tovary, #taktika,
     #siz-tovary, #med-tovary, #mvd-tovary, #services-tovary, #active-tovary, #contacts {
       scroll-margin-top: 70px;
+    }
+        /* ==========================================
+       АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ УСТРОЙСТВ
+       ========================================== */
+    
+    /* Убираем горизонтальную прокрутку */
+    html, body {
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    /* Общие правила для экранов меньше 768px (планшеты и телефоны) */
+    @media (max-width: 768px) {
+      
+      /* 1. Меню навигации: делаем прокрутку вбок */
+      nav > div {
+        justify-content: flex-start !important;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 5px;
+      }
+      nav a {
+        white-space: nowrap;
+        padding: 14px 10px !important;
+        font-size: 14px !important;
+      }
+
+      /* 2. Шапка сайта: уменьшаем заголовок */
+      header h1 {
+        font-size: 26px !important;
+      }
+      header p {
+        font-size: 14px !important;
+      }
+
+      /* 3. Сетки товаров: делаем 1 колонку (если экран узкий) или 2 */
+      [id^="setka-"] {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)) !important;
+        gap: 12px !important;
+      }
+
+      /* 4. Карточки товаров: уменьшаем высоту картинки, чтобы не занимала весь экран */
+      .karusel-foto {
+        height: 250px !important;
+      }
+      .karusel-nazad, .karusel-vpered {
+        width: 28px !important;
+        height: 28px !important;
+        line-height: 28px !important;
+        font-size: 16px !important;
+      }
+
+      /* 5. Блок "Контакты": карта уходит вниз, текст наверх */
+      #contacts > div {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+      }
+      #contacts iframe {
+        height: 300px !important;
+      }
+    }
+
+    /* Для очень маленьких экранов (телефоны) */
+    @media (max-width: 480px) {
+      /* Навигация в 1 строку */
+      [id^="setka-"] {
+        grid-template-columns: 1fr !important; /* Карточки в 1 колонку */
+      }
+      .karusel-foto {
+        height: 300px !important; /* Чуть больше высота на узком экране */
+      }
     }
   </style>
 </head>
