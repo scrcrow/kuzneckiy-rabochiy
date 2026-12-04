@@ -125,8 +125,9 @@
 </head>
 <body>
 
-  <!-- ===== ФИКСИРОВАННАЯ ВЕРХНЯЯ ПАНЕЛЬ (Телефон + Меню) ===== -->
-  <div style="position:fixed; top:0; left:0; width:100%; z-index:100; box-shadow:0 4px 10px rgba(0,0,0,0.05);">
+  <!-- ===== ФИКСИРОВАННЫЙ ВЕРХ (Телефон + Меню) ===== -->
+  <!-- Мы оставили здесь только телефон и меню. Шапку вынесли наружу. -->
+  <div style="position:fixed; top:0; left:0; width:100%; z-index:100; background:var(--card); box-shadow:0 4px 10px rgba(0,0,0,0.05);">
     
     <!-- Чёрная полоска с телефоном -->
     <div style="background:#1f1f1f; color:var(--cream); font-size:14px; padding:8px 20px;">
@@ -142,7 +143,7 @@
     </div>
 
     <!-- Белое меню -->
-    <nav style="background:var(--card); border-bottom:1px solid var(--border); padding:0 20px;">
+    <nav style="border-bottom:1px solid var(--border); padding:0 20px;">
       <div style="max-width:1100px; margin:0 auto; display:flex; justify-content:center; flex-wrap:wrap; gap:0;">
         <a href="#kostyumy" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Рабочая одежда</a>
         <a href="#obuv-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Обувь</a>
@@ -155,11 +156,11 @@
       </div>
     </nav>
   </div>
-  <!-- ===== КОНЕЦ ФИКСИРОВАННОЙ ПАНЕЛИ ===== -->
+  <!-- ===== КОНЕЦ ФИКСИРОВАННОГО ВЕРХА ===== -->
 
 
-  <!-- ===== ОБЫЧНАЯ ШАПКА С НАЗВАНИЕМ (уезжает при прокрутке) ===== -->
-  <!-- Добавили margin-top:100px, чтобы она не заезжала под фиксированную панель -->
+  <!-- ===== НАЗВАНИЕ МАГАЗИНА (Уезжает при прокрутке) ===== -->
+  <!-- margin-top:100px нужен, чтобы шапка не спряталась под фиксированный телефон+меню при загрузке -->
   <header style="background:var(--graphite); color:var(--cream); padding:28px 20px; text-align:center; border-bottom:4px solid var(--accent); margin-top:100px;">
     <h1 style="margin:0; font-size:34px; letter-spacing:1px;">Кузнецкий рабочий</h1>
     <p style="margin:8px 0 0; font-size:16px; color:var(--cream); opacity:0.9;">
@@ -171,7 +172,6 @@
   </header>
 
   <!-- ===== ОСНОВНОЙ КОНТЕНТ ===== -->
-  <!-- Тут padding-top можно сделать обычным, так как меню уже не перекрывает контент -->
   <main style="padding:40px 20px; max-width:1400px; margin:0 auto;">
 
     <h2 style="text-align:center; font-size:28px; margin-top:0;">Наш ассортимент</h2>
