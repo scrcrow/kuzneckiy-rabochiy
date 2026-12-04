@@ -125,19 +125,42 @@
 </head>
 <body>
 
-   <div style="background:#1f1f1f; color:var(--cream); font-size:14px; padding:8px 20px; position:fixed; top:0; left:0; width:100%; z-index:102; box-sizing:border-box;">
-    <div style="max-width:1100px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
-      <div>
-        <a href="tel:+79133131028" style="color:var(--cream); text-decoration:none;">📞 +7 913 313-10-28</a>
-        <span style="margin-left:18px; opacity:0.75;">🕐 Пн–Пт 10:00–18:00</span>
-      </div>
-      <div>
-        <a href="https://wa.me/79133131028" target="_blank" style="color:var(--cream); text-decoration:none; opacity:0.9;">💬 WhatsApp</a>
+  <!-- ===== ФИКСИРОВАННАЯ ВЕРХНЯЯ ПАНЕЛЬ (Телефон + Меню) ===== -->
+  <div style="position:fixed; top:0; left:0; width:100%; z-index:100; box-shadow:0 4px 10px rgba(0,0,0,0.05);">
+    
+    <!-- Чёрная полоска с телефоном -->
+    <div style="background:#1f1f1f; color:var(--cream); font-size:14px; padding:8px 20px;">
+      <div style="max-width:1100px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+        <div>
+          <a href="tel:+79133131028" style="color:var(--cream); text-decoration:none;">📞 +7 913 313-10-28</a>
+          <span style="margin-left:18px; opacity:0.75;">🕐 Пн–Пт 10:00–18:00</span>
+        </div>
+        <div>
+          <a href="https://wa.me/79133131028" target="_blank" style="color:var(--cream); text-decoration:none; opacity:0.9;">💬 WhatsApp</a>
+        </div>
       </div>
     </div>
-  </div>
 
-    <header style="background:var(--graphite); color:var(--cream); padding:28px 20px; text-align:center; border-bottom:4px solid var(--accent); margin-top:37px;">
+    <!-- Белое меню -->
+    <nav style="background:var(--card); border-bottom:1px solid var(--border); padding:0 20px;">
+      <div style="max-width:1100px; margin:0 auto; display:flex; justify-content:center; flex-wrap:wrap; gap:0;">
+        <a href="#kostyumy" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Рабочая одежда</a>
+        <a href="#obuv-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Обувь</a>
+        <a href="#siz-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">СИЗ</a>
+        <a href="#med-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Медицина</a>
+        <a href="#mvd-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">МВД</a>
+        <a href="#services-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Сферы услуг</a>
+        <a href="#active-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Активный отдых</a>
+        <a href="#contacts" style="padding:16px 14px; text-decoration:none; color:var(--accent); font-size:15px; border-bottom:3px solid transparent; font-weight:bold;">Контакты</a>
+      </div>
+    </nav>
+  </div>
+  <!-- ===== КОНЕЦ ФИКСИРОВАННОЙ ПАНЕЛИ ===== -->
+
+
+  <!-- ===== ОБЫЧНАЯ ШАПКА С НАЗВАНИЕМ (уезжает при прокрутке) ===== -->
+  <!-- Добавили margin-top:100px, чтобы она не заезжала под фиксированную панель -->
+  <header style="background:var(--graphite); color:var(--cream); padding:28px 20px; text-align:center; border-bottom:4px solid var(--accent); margin-top:100px;">
     <h1 style="margin:0; font-size:34px; letter-spacing:1px;">Кузнецкий рабочий</h1>
     <p style="margin:8px 0 0; font-size:16px; color:var(--cream); opacity:0.9;">
       Спецодежда, обувь и СИЗ в Новокузнецке — для предприятий и частных клиентов
@@ -147,20 +170,9 @@
     </p>
   </header>
 
-      <nav style="background:var(--card); border-bottom:1px solid var(--border); padding:0 20px; position:fixed; top:37px; left:0; width:100%; z-index:101; box-shadow:0 4px 10px rgba(0,0,0,0.05); box-sizing:border-box;">
-    <div style="max-width:1100px; margin:0 auto; display:flex; justify-content:center; flex-wrap:wrap; gap:0;">
-      <a href="#kostyumy" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Рабочая одежда</a>
-      <a href="#obuv-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Обувь</a>
-      <a href="#siz-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">СИЗ</a>
-      <a href="#med-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Медицина</a>
-      <a href="#mvd-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">МВД</a>
-      <a href="#services-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Сферы услуг</a>
-      <a href="#active-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Активный отдых</a>
-      <a href="#contacts" style="padding:16px 14px; text-decoration:none; color:var(--accent); font-size:15px; border-bottom:3px solid transparent; font-weight:bold;">Контакты</a>
-    </div>
-  </nav>
-
-    <main style="padding:120px 20px 40px 20px; max-width:1400px; margin:0 auto;">
+  <!-- ===== ОСНОВНОЙ КОНТЕНТ ===== -->
+  <!-- Тут padding-top можно сделать обычным, так как меню уже не перекрывает контент -->
+  <main style="padding:40px 20px; max-width:1400px; margin:0 auto;">
 
     <h2 style="text-align:center; font-size:28px; margin-top:0;">Наш ассортимент</h2>
      <p style="text-align:center; color:var(--text-muted); font-style:italic; font-size:14px; margin-top:6px;">
