@@ -146,7 +146,7 @@
     </div>
 
     <!-- Белое меню -->
-    <nav style="border-bottom:1px solid var(--border); padding:0 20px;">
+    <nav id="main-nav" style="border-bottom:1px solid var(--border); padding:0 20px;">
       <div style="max-width:1100px; margin:0 auto; display:flex; justify-content:center; flex-wrap:wrap; gap:0;">
         <a href="#kostyumy" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Рабочая одежда</a>
         <a href="#obuv-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Обувь</a>
@@ -1705,6 +1705,34 @@
         window.scrollTo({ top: 0, behavior: 'smooth' });
       });
     }
+  </script>
+    <script>
+    // ==========================================
+    // 4. ПОДСВЕТКА АКТИВНОГО ПУНКТА МЕНЮ
+    // ==========================================
+    document.addEventListener("DOMContentLoaded", function() {
+      var sections = document.querySelectorAll("main div[id]");
+      var navLinks = document.querySelectorAll("#main-nav a");
+
+      function changeActiveLink() {
+        var index = sections.length;
+        while(--index && window.scrollY + 150 < sections[index].offsetTop) {}
+        
+        navLinks.forEach((link) => link.style.borderBottom = "3px solid transparent");
+        
+        // Находим ссылку, которая ведет на этот раздел
+        if (sections[index]) {
+          var currentId = sections[index].getAttribute("id");
+          navLinks.forEach((link) => {
+            if (link.getAttribute("href") === "#" + currentId) {
+              link.style.borderBottom = "3px solid var(--accent)";
+            }
+          });
+        }
+      }
+
+      window.addEventListener("scroll", changeActiveLink);
+    });
   </script>
 </body>
 </html>
