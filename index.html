@@ -47,11 +47,32 @@
     #siz-tovary, #med-tovary, #mvd-tovary, #services-tovary, #active-tovary, #contacts {
       scroll-margin-top: 70px;
     }
+        /* Стили для меню навигации */
+    .nav-link {
+      padding: 16px 14px;
+      text-decoration: none;
+      color: var(--text);
+      font-size: 15px;
+      border-bottom: 3px solid transparent;
+      transition: all 0.2s ease; /* Плавный переход цвета */
+    }
+
+    /* Эффект при наведении мышки */
+    .nav-link:hover {
+      color: var(--accent); /* Текст становится оранжевым */
+      background-color: #f9f9f9; /* Легкий серый фон */
+    }
+
+    /* Активный пункт (который подсвечивается скриптом) */
+    .nav-link.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent); /* Оранжевая линия снизу */
+    }
         /* ==========================================
        АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ УСТРОЙСТВ
        ========================================== */
-    
-    /* Убираем горизонтальную прокрутку */
+     
+       /* Убираем горизонтальную прокрутку */
     html {
       overflow-x: hidden;
       width: 100%;
@@ -148,14 +169,14 @@
     <!-- Белое меню -->
     <nav id="main-nav" style="border-bottom:1px solid var(--border); padding:0 20px;">
       <div style="max-width:1100px; margin:0 auto; display:flex; justify-content:center; flex-wrap:wrap; gap:0;">
-        <a href="#kostyumy" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Рабочая одежда</a>
-        <a href="#obuv-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Обувь</a>
-        <a href="#siz-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">СИЗ</a>
-        <a href="#med-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Медицина</a>
-        <a href="#mvd-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">МВД</a>
-        <a href="#services-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Сферы услуг</a>
-        <a href="#active-tovary" style="padding:16px 14px; text-decoration:none; color:var(--text); font-size:15px; border-bottom:3px solid transparent;">Активный отдых</a>
-        <a href="#contacts" style="padding:16px 14px; text-decoration:none; color:var(--accent); font-size:15px; border-bottom:3px solid transparent; font-weight:bold;">Контакты</a>
+        <a href="#kostyumy" class="nav-link">Рабочая одежда</a>
+        <a href="#obuv-tovary" class="nav-link">Обувь</a>
+        <a href="#siz-tovary" class="nav-link">СИЗ</a>
+        <a href="#med-tovary" class="nav-link">Медицина</a>
+        <a href="#mvd-tovary" class="nav-link">МВД</a>
+        <a href="#services-tovary" class="nav-link">Сферы услуг</a>
+        <a href="#active-tovary" class="nav-link">Активный отдых</a>
+        <a href="#contacts" class="nav-link" style="color:var(--accent); font-weight:bold;">Контакты</a>
       </div>
     </nav>
   </div>
@@ -1718,14 +1739,15 @@
         var index = sections.length;
         while(--index && window.scrollY + 150 < sections[index].offsetTop) {}
         
-        navLinks.forEach((link) => link.style.borderBottom = "3px solid transparent");
+        // Убираем класс active у всех ссылок
+        navLinks.forEach((link) => link.classList.remove("active"));
         
-        // Находим ссылку, которая ведет на этот раздел
+        // Добавляем класс active нужной ссылке
         if (sections[index]) {
           var currentId = sections[index].getAttribute("id");
           navLinks.forEach((link) => {
             if (link.getAttribute("href") === "#" + currentId) {
-              link.style.borderBottom = "3px solid var(--accent)";
+              link.classList.add("active");
             }
           });
         }
